@@ -7,6 +7,8 @@ services:
       POSTGRES_DB: vetcare
       POSTGRES_USER: vetcare
       POSTGRES_PASSWORD: "${POSTGRES_PASSWORD:-vetcare-local}"
+    ports:
+      - "5433:5432"
     volumes:
       - vetcare_db:/var/lib/postgresql/data
     healthcheck:
